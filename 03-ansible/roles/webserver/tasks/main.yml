@@ -1,0 +1,17 @@
+---
+- name: Ensure application directory exists
+  file:
+    path: /opt/myapp
+    state: directory
+    mode: '0755'
+
+- name: Check if the application container is running
+  shell: docker ps -q -f name=myapp-app-1
+  register: container_status
+  ignore_errors: true
+
+- name: Deploy application if not running
+  shell: |
+    cd /opt/myapp
+    docker compose up -d
+  when: container_status.stdout == ""

@@ -1,0 +1,6 @@
+---
+- name: Ensure web application is running
+  hosts: local
+  become: yes
+  roles:
+    - webserver
