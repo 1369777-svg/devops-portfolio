@@ -63,11 +63,11 @@
 
 ## 📸 Доказательства работы
 
-- **Упавший пайплайн и сработавший Rollback:**
-  ![Упавший пайплайн](https://github.com/1369777-svg/pet-rollback/blob/main/screenshots/Screenshot%20From%202026-12-11%2012-19-04.png?raw=true)
+- **Успешный пайплайн:**
+  ![Green Pipeline](screenshots/github_actions_green.png)
 
-- **Успешный пайплайн после починки:**
-  ![Успешный пайплайн](https://github.com/1369777-svg/pet-rollback/blob/main/screenshots/Screenshot%20From%202026-12-11%2012-26-48.png?raw=true)
+- **Упавший пайплайн и сработавший Rollback:**
+  ![Rollback](screenshots/github_actions_rollback.png)
 
 - **Терминал (сайт жив, работает старая версия):**
-  ![Терминал](https://github.com/1369777-svg/pet-rollback/blob/main/screenshots/Screenshot%20From%202026-12-11%2012-19-04.png?raw=true)
+  ![Terminal](screenshots/terminal_health.png)
