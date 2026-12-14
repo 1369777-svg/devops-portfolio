@@ -33,12 +33,12 @@
 
 ## 📸 Доказательства работы
 
-### 1. Дашборд Grafana (Пик нагрузки на CPU)
-![Дашборд](screenshots/loaded%20screenshot.png)
+- **Дашборд Grafana (пик нагрузки):**
+  ![Grafana CPU](screenshots/grafana_cpu_spike.png)
 
-### 2. Правило алерта в состоянии Firing
-![Алерт](screenshots/firing%20screenshot.png)
+- **Правило алерта Firing:**
+  ![Alert Firing](screenshots/grafana_alert_firing.png)
 
-### 3. Уведомления в Telegram (Авария и Восстановление)
-![Telegram](screenshots/tg%20firing%20message.png)
-![Telegram](screenshots/tg%20resolve%20message.png)
+- **Telegram: Firing и Resolved:**
+  ![Telegram Firing](screenshots/telegram_firing.png)
+  ![Telegram Resolved](screenshots/telegram_resolved.png)

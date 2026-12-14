@@ -34,12 +34,12 @@ A monitoring stack is deployed using Docker Compose:
 ## 📸 Evidence
 
 ### 1. Grafana Dashboard (CPU Spike)
-![Grafana Dashboard](screenshots/loaded%20screenshot.png)
+![Grafana Dashboard](screenshots/grafana_cpu_spike.png)
 
 ### 2. Alert Rule Firing
-![Alert Rule Firing](screenshots/firing%20screenshot.png)
+![Alert Rule Firing](screenshots/grafana_alert_firing.png)
 
 ### 3. Telegram Notifications (Firing & Resolved)
-![Telegram Firing](screenshots/tg%20firing%20message.png)
-![Telegram Resolved](screenshots/tg%20resolve%20message.png)
-![Telegram Resolved](screenshots/tg%20resolve%20message.png)
+![Telegram Firing](screenshots/telegram_firing.png)
+![Telegram Resolved](screenshots/telegram_resolved.png)
+![Telegram Resolved](screenshots/telegram_resolved.png)
