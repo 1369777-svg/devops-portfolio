@@ -1,5 +1,7 @@
 # DevOps Portfolio: три ключевых проекта
 
+🌐 **Live Portfolio:** [https://1369777-svg.github.io/devops-portfolio/](https://1369777-svg.github.io/devops-portfolio/)
+
 Репозиторий содержит три учебных проекта, демонстрирующих ключевые практики DevOps: CI/CD с автоматическим откатом, мониторинг и алертинг, а также Infrastructure as Code (обнаружение дрейфа конфигурации).
 
 🇬🇧 [Read in English](README_EN.md)

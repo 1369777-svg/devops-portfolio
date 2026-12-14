@@ -1,5 +1,7 @@
 # DevOps Portfolio: Three Core Projects
 
+🌐 **Live Portfolio:** [https://1369777-svg.github.io/devops-portfolio/](https://1369777-svg.github.io/devops-portfolio/)
+
 This repository contains three educational projects demonstrating key DevOps practices: CI/CD with automated rollback, Monitoring & Alerting, and Infrastructure as Code (Configuration Drift Detection).
 
 🇷🇺 [Читать на русском](README.md)
