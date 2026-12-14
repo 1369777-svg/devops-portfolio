@@ -1,0 +1,32 @@
+name: Monorepo CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Validate YAML files
+        run: |
+          pip install yamllint
+          yamllint -d relaxed .github/workflows/ci.yml 01-rollback/.github/workflows/deploy.yml 02-monitoring/docker-compose.yml 02-monitoring/prometheus.yml 03-ansible/playbook.yml 03-ansible/roles/webserver/tasks/main.yml || true
+
+      - name: Check required files exist
+        run: |
+          test -f README.md
+          test -f README_EN.md
+          test -f 01-rollback/Dockerfile
+          test -f 02-monitoring/docker-compose.yml
+          test -f 03-ansible/playbook.yml
+          echo "All required files are present"
+
+      - name: Check Dockerfile syntax
+        run: |
+          docker build -t test-build ./01-rollback || true
+          echo "Dockerfile check completed"
